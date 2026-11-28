@@ -4,3 +4,6 @@
 2026-11-28T21:09:19.327Z - GET /?search=node%20%E2%86%92%20should%20show%20only%20posts%20with%20%22node%22%20in%20title - 200 - 1ms
 2026-11-28T21:09:37.328Z - GET /?sort=popular%20%E2%86%92%20should%20show%20John%20first%20(25%20likes) - 200 - 1ms
 2026-11-28T21:10:05.730Z - GET /?page=1&limit=1%20%E2%86%92%20should%20show%20only%201%20post,%20total:%203 - 200 - 0ms
+2026-11-28T21:19:14.545Z - GET /?author=Jane - 200 - 6ms
+2026-11-28T21:21:01.360Z - GET /?search=node - 200 - 1ms
+2026-11-28T21:21:26.979Z - GET /?sort=popular - 200 - 1ms
