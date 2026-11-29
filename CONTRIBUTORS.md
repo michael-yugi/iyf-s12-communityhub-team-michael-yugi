@@ -68,3 +68,11 @@
 - Tasks: Styling, A11y Audit, Protected Route, Full Profile (Posts + Todos)
 - Files: frontend/src/exercises/Stephen-Dev254/ + frontend/src/pages/Profile.jsx, Login.jsx
 - Lighthouse Accessibility: 96 / 100 
+
+### Stephen Muriu - Member 4 - Week 10 (Backend)
+- GitHub: Stephen-Dev254
+- Tasks: Backend middleware, error handling, dotenv config, full Posts CRUD, filtering/sorting/pagination, Comments API, Day 1 routes
+- Files: backend/server.js, backend/src/app.js, backend/src/controllers/postsController.js, backend/src/routes/posts.js, backend/src/data/store.js, backend/.gitignore, backend/.env.example
+- Endpoints: GET /api/posts, GET /api/posts/:id, POST /api/posts, PUT /api/posts/:id, DELETE /api/posts/:id, GET/POST /api/posts/:id/comments, GET /about, GET /api/time, GET /api/posts/protected
+- Fixes: Removed committed backend/node_modules from git tracking, added backend/.gitignore + backend/.env.example, wired dotenv + process.env.PORT
+- Verified: All endpoints tested with curl - CRUD, comments, 404, 400 validation, 401 auth, filtering author=Jane
