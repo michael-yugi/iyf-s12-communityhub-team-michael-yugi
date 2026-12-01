@@ -164,6 +164,10 @@ frontend/
 
 The repository also has a root `README.md`, `CONTRIBUTORS.md`, and Node `.gitignore`; `frontend/` contains the Vite package files and configuration.
 
+## SQLite Fundamentals Exercise
+
+Run `sqlite3 communityhub.db < sql/task-21-5.sql` from the repository root to create the sample users and posts tables and execute the requested sorting, author filter, and join queries. SQL is a good choice when data has clear relationships and needs reliable constraints, transactions, or queries across related tables. NoSQL can fit better when records vary significantly in shape or the application needs to scale around document based data.
+
 ## Suggested Order of Work
 
 1. Member 1 creates the repository, configures collaboration and branch protection, and opens the Vite scaffold PR.
