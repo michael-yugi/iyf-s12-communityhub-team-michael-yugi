@@ -1,6 +1,18 @@
 const express = require('express');
 const router = express.Router();
+<<<<<<< HEAD
 const { getAllPosts, getPostById, createPost, updatePost, deletePost, likePost, getComments, addComment } = require('../controllers/postsController');
+=======
+const postsController = require('../controllers/postsController');
+const { validatePost } = require('../middleware/validate');
+
+router.get('/', postsController.getAllPosts);
+router.get('/:id', postsController.getPostById);
+router.post('/', validatePost, postsController.createPost);
+router.put('/:id', postsController.updatePost);
+router.delete('/:id', postsController.deletePost);
+const { getAllPosts, getPostById, createPost, updatePost, deletePost, getComments, addComment } = require('../controllers/postsController');
+>>>>>>> origin/main
 const { validatePost } = require('../middleware/validate');
 const requireAuth = require('../middleware/requireAuth');
 

@@ -1,6 +1,7 @@
 const Post = require('../models/Post');
 const Comment = require('../models/Comment');
 
+<<<<<<< HEAD
 // Get all posts
 const getAllPosts = async (req, res, next) => {
     try {
@@ -16,6 +17,32 @@ const getAllPosts = async (req, res, next) => {
         const total = await Post.countDocuments(query);
         res.json({ posts, pagination: { page: parseInt(page), limit: parseInt(limit), total, pages: Math.ceil(total / limit) } });
     } catch (error) { next(error); }
+=======
+const getAllPosts = (req, res) => {
+  res.json(store.posts);
+};
+
+const getPostById = (req, res, next) => {
+  const id = parseInt(req.params.id, 10);
+  const post = store.posts.find((p) => p.id === id);
+
+  if (!post) {
+    const err = new Error('Post not found');
+    err.statusCode = 404;
+    return next(err);
+  }
+
+  const { author, search, sort, page = 1, limit = 10 } = req.query;
+  let result = [...store.posts];
+  if (author) result = result.filter(p => p.author.toLowerCase().includes(author.toLowerCase()));
+  if (search) result = result.filter(p => (p.title + ' ' + p.content).toLowerCase().includes(search.toLowerCase()));
+  if (sort === 'newest') result.sort((a,b) => new Date(b.createdAt) - new Date(a.createdAt));
+  if (sort === 'popular') result.sort((a,b) => b.likes - a.likes);
+  const pageNum = parseInt(page);
+  const limitNum = parseInt(limit);
+  const start = (pageNum - 1) * limitNum;
+  res.json({ total: result.length, page: pageNum, limit: limitNum, posts: result.slice(start, start + limitNum) });
+>>>>>>> origin/main
 };
 
 // Get single post
@@ -30,6 +57,7 @@ const getPostById = async (req, res, next) => {
     }
 };
 
+<<<<<<< HEAD
 // Create post
 const createPost = async (req, res, next) => {
     try {
@@ -65,6 +93,76 @@ const updatePost = async (req, res, next) => {
         }
         next(error);
     }
+=======
+const createPost = (req, res) => {
+  const { title, content, author } = req.body;
+
+  const newPost = {
+    id: store.nextPostId++,
+    title: title.trim(),
+    content: content.trim(),
+    author: author.trim(),
+    createdAt: new Date().toISOString(),
+    likes: 0,
+  };
+
+  const newPost = { id: Date.now(), title, content, author, likes: 0, comments: [], createdAt: new Date().toISOString() };
+  store.posts.push(newPost);
+  res.status(201).json(newPost);
+};
+
+const updatePost = (req, res, next) => {
+  const id = parseInt(req.params.id, 10);
+  const postIndex = store.posts.findIndex((p) => p.id === id);
+
+  if (postIndex === -1) {
+    const err = new Error('Post not found');
+    err.statusCode = 404;
+    return next(err);
+  }
+
+  const { title, content } = req.body;
+  store.posts[postIndex] = {
+    ...store.posts[postIndex],
+    title: typeof title === 'string' && title.trim() ? title.trim() : store.posts[postIndex].title,
+    content: typeof content === 'string' && content.trim() ? content.trim() : store.posts[postIndex].content,
+    updatedAt: new Date().toISOString(),
+  };
+
+  res.json(store.posts[postIndex]);
+};
+
+const deletePost = (req, res, next) => {
+  const id = parseInt(req.params.id, 10);
+  const postIndex = store.posts.findIndex((p) => p.id === id);
+
+  if (postIndex === -1) {
+    const err = new Error('Post not found');
+    err.statusCode = 404;
+    return next(err);
+  }
+
+  store.posts.splice(postIndex, 1);
+  res.status(204).send();
+};
+
+module.exports = {
+  getAllPosts,
+  getPostById,
+  createPost,
+  updatePost,
+  deletePost,
+};
+const updatePost = (req, res) => {
+  const post = store.posts.find(p => p.id === Number(req.params.id));
+  if (!post) return res.status(404).json({ error: 'Post not found' });
+  const { title, content, author, likes } = req.body;
+  if (title !== undefined) post.title = title;
+  if (content !== undefined) post.content = content;
+  if (author !== undefined) post.author = author;
+  if (likes !== undefined) post.likes = likes;
+  res.json(post);
+>>>>>>> origin/main
 };
 
 // Delete post
