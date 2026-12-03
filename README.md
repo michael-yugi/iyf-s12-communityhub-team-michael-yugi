@@ -4,8 +4,6 @@
 
 Divide the React lessons, exercises, daily challenges, and CommunityHub frontend work so every team member owns meaningful work, contributes through GitHub, and practices the React fundamentals.
 
-This team has confirmed a four-member allocation. The course kickoff text says teams should have 2–3 people, so confirm that the four-member arrangement is accepted by the instructor.
-
 ## Team Allocation at a Glance
 
 | Member | GitHub username | Main responsibility | Primary deliverable |
@@ -163,6 +161,10 @@ frontend/
 ```
 
 The repository also has a root `README.md`, `CONTRIBUTORS.md`, and Node `.gitignore`; `frontend/` contains the Vite package files and configuration.
+
+## SQLite Fundamentals Exercise
+
+Run `sqlite3 communityhub.db < sql/task-21-5.sql` from the repository root to create the sample users and posts tables and execute the requested sorting, author filter, and join queries. SQL is a good choice when data has clear relationships and needs reliable constraints, transactions, or queries across related tables. NoSQL can fit better when records vary significantly in shape or the application needs to scale around document based data.
 
 ## Suggested Order of Work
 
