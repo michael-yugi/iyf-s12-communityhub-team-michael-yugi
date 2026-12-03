@@ -84,3 +84,34 @@
 - Endpoints: GET /api/posts, GET /api/posts/:id, POST /api/posts, PUT /api/posts/:id, DELETE /api/posts/:id, POST /api/posts/:id/like, GET/POST /api/posts/:id/comments, GET /api/test-db
 - Fixes: Fixed PUT validation bug, resolved merge conflict in postsController.js + posts.js + server.js - kept Mongoose version over in-memory store
 - Verified: CRUD tested with curl, pagination/search/sort, 400 validation, 404 handling
+
+
+
+
+
+### @Stephen-Dev254
+
+#### Week 8
+- **PRs I opened:** [Add ...](https://github.com/michael-yugi/iyf-s12-communityhub-team-michael-yugi/pull/11)
+- **PRs I reviewed:** [Review ...](https://github.com/michael-yugi/iyf-s12-communityhub-team-michael-yugi/pull/12)
+- **Issues I closed:** [Issue ...](https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/issues/)
+
+#### Week 9
+- **PRs I opened:** [Add ...](https://github.com/michael-yugi/iyf-s12-communityhub-team-michael-yugi/pull/20)
+- **PRs I reviewed:** [Review ...](https://github.com/michael-yugi/iyf-s12-communityhub-team-michael-yugi/pull/16)
+- **Issues I closed:** [Issue ...](https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/issues/)
+
+#### Week 10
+- **PRs I opened:** [Add ...](https://github.com/michael-yugi/iyf-s12-communityhub-team-michael-yugi/pull/23)
+- **PRs I reviewed:** [Review ...](https://github.com/michael-yugi/iyf-s12-communityhub-team-michael-yugi/pull/25)
+- **Issues I closed:** [Issue ...](https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/issues/)
+
+#### Week 11
+- **PRs I opened:** [Add ...](https://github.com/michael-yugi/iyf-s12-communityhub-team-michael-yugi/pull/31)
+- **PRs I reviewed:** [Review ...](https://github.com/michael-yugi/iyf-s12-communityhub-team-michael-yugi/pull/30)
+- **Issues I closed:** [Issue ...](https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/issues/)
+
+#### Week 12
+- **PRs I opened:** [Add ...](https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/pull/8)
+- **PRs I reviewed:** [Review ...](https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/pull/7)
+- **Issues I closed:** [Issue ...](https://github.com/michael-yugi/iyf-s12-community.hub-team-michael-yugi/issues/PUT-NUMBER)
