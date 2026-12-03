@@ -63,3 +63,24 @@
    - `Task163.jsx` - TodoList (arrays in state)
    - `Task164.jsx` - Stats, PostList, PostCard with lifting state up
 6. Verified: `npm test` - 5 passed, `npm run build` - built in 170ms.
+### Stephen Muriu - Member 4 - Week 9
+- GitHub: Stephen-Dev254
+- Tasks: Styling, A11y Audit, Protected Route, Full Profile (Posts + Todos)
+- Files: frontend/src/exercises/Stephen-Dev254/ + frontend/src/pages/Profile.jsx, Login.jsx
+- Lighthouse Accessibility: 96 / 100 
+
+### Stephen Muriu - Member 4 - Week 10 (Backend)
+- GitHub: Stephen-Dev254
+- Tasks: Backend middleware, error handling, dotenv config, full Posts CRUD, filtering/sorting/pagination, Comments API, Day 1 routes
+- Files: backend/server.js, backend/src/app.js, backend/src/controllers/postsController.js, backend/src/routes/posts.js, backend/src/data/store.js, backend/.gitignore, backend/.env.example
+- Endpoints: GET /api/posts, GET /api/posts/:id, POST /api/posts, PUT /api/posts/:id, DELETE /api/posts/:id, GET/POST /api/posts/:id/comments, GET /about, GET /api/time, GET /api/posts/protected
+- Fixes: Removed committed backend/node_modules from git tracking, added backend/.gitignore + backend/.env.example, wired dotenv + process.env.PORT
+- Verified: All endpoints tested with curl - CRUD, comments, 404, 400 validation, 401 auth, filtering author=Jane
+
+### Stephen Muriu - Member 3 - Week 11 (Databases & Auth)
+- GitHub: Stephen-Dev254
+- Tasks: 21.1 MongoDB Setup, 21.2 Mongoose Models (Post, Comment), 21.3 CRUD with Mongoose, Day 1 Connect to MongoDB
+- Files: backend/src/config/database.js, backend/src/models/Post.js, backend/src/models/Comment.js, backend/src/controllers/postsController.js, backend/src/routes/posts.js, backend/exercises/Stephen-Dev254/
+- Endpoints: GET /api/posts, GET /api/posts/:id, POST /api/posts, PUT /api/posts/:id, DELETE /api/posts/:id, POST /api/posts/:id/like, GET/POST /api/posts/:id/comments, GET /api/test-db
+- Fixes: Fixed PUT validation bug, resolved merge conflict in postsController.js + posts.js + server.js - kept Mongoose version over in-memory store
+- Verified: CRUD tested with curl, pagination/search/sort, 400 validation, 404 handling
