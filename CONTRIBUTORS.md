@@ -76,3 +76,11 @@
 - Endpoints: GET /api/posts, GET /api/posts/:id, POST /api/posts, PUT /api/posts/:id, DELETE /api/posts/:id, GET/POST /api/posts/:id/comments, GET /about, GET /api/time, GET /api/posts/protected
 - Fixes: Removed committed backend/node_modules from git tracking, added backend/.gitignore + backend/.env.example, wired dotenv + process.env.PORT
 - Verified: All endpoints tested with curl - CRUD, comments, 404, 400 validation, 401 auth, filtering author=Jane
+
+### Stephen Muriu - Member 3 - Week 11 (Databases & Auth)
+- GitHub: Stephen-Dev254
+- Tasks: 21.1 MongoDB Setup, 21.2 Mongoose Models (Post, Comment), 21.3 CRUD with Mongoose, Day 1 Connect to MongoDB
+- Files: backend/src/config/database.js, backend/src/models/Post.js, backend/src/models/Comment.js, backend/src/controllers/postsController.js, backend/src/routes/posts.js, backend/exercises/Stephen-Dev254/
+- Endpoints: GET /api/posts, GET /api/posts/:id, POST /api/posts, PUT /api/posts/:id, DELETE /api/posts/:id, POST /api/posts/:id/like, GET/POST /api/posts/:id/comments, GET /api/test-db
+- Fixes: Fixed PUT validation bug, resolved merge conflict in postsController.js + posts.js + server.js - kept Mongoose version over in-memory store
+- Verified: CRUD tested with curl, pagination/search/sort, 400 validation, 404 handling
