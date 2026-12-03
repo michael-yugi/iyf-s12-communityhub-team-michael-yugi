@@ -33,3 +33,6 @@ app.get('/about', (req, res) => res.json({ message: 'CommunityHub - a community 
 app.get('/api/time', (req, res) => res.json({ time: new Date().toISOString(), requestTime: req.requestTime }));
 app.use(errorHandler);
 module.exports = app;
+
+const authRoutes = require('./routes/auth');
+app.use('/api/auth', authRoutes);
