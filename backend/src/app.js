@@ -19,3 +19,6 @@ app.use((req, res, next) => {
 app.use(errorHandler);
 
 module.exports = app;
+
+const authRoutes = require('./routes/auth');
+app.use('/api/auth', authRoutes);
